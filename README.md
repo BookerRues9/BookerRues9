@@ -1,8 +1,6 @@
 # McArthur
 
-Software developer focused on Android environments, low-level integration, reverse engineering, and game development.
-
-I prioritize stability, clean architecture, performance, and maintainable native solutions across Android and desktop platforms.
+Software developer 🤙
 
 ---
 
