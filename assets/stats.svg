@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="176" viewBox="0 0 400 176">
+<style>
+  .bg{fill:#ffffff;stroke:#d0d7de}
+  .t{fill:#24292f;font:600 15px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+  .l{fill:#57606a;font:400 12px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+  .v{fill:#24292f;font:600 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0d1117;stroke:#30363d} .t,.v{fill:#e6edf3} .l{fill:#8b949e}
+  }
+</style>
+<rect class="bg" x="0.5" y="0.5" rx="6" width="399" height="175"/>
+<text class="t" x="20" y="30">BookerRues9 on GitHub</text>
+<circle cx="25" cy="54" r="4" fill="#8957e5"/><text class="l" x="38" y="58">Repositories updated (last 180 days)</text><text class="v" x="380" y="58" text-anchor="end">4</text>
+<circle cx="25" cy="80" r="4" fill="#8957e5"/><text class="l" x="38" y="84">Public repositories</text><text class="v" x="380" y="84" text-anchor="end">6</text>
+<circle cx="25" cy="106" r="4" fill="#8957e5"/><text class="l" x="38" y="110">Stars earned</text><text class="v" x="380" y="110" text-anchor="end">22</text>
+<circle cx="25" cy="132" r="4" fill="#8957e5"/><text class="l" x="38" y="136">Commits (last year)</text><text class="v" x="380" y="136" text-anchor="end">169</text>
+<circle cx="25" cy="158" r="4" fill="#8957e5"/><text class="l" x="38" y="162">Pull requests (last year)</text><text class="v" x="380" y="162" text-anchor="end">0</text>
+</svg>

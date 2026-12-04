@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="198" viewBox="0 0 400 198">
+<style>
+  .bg{fill:#ffffff;stroke:#d0d7de}
+  .t{fill:#24292f;font:600 15px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+  .l{fill:#57606a;font:400 12px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+  .v{fill:#24292f;font:600 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0d1117;stroke:#30363d} .t,.v{fill:#e6edf3} .l{fill:#8b949e}
+  }
+</style>
+<rect class="bg" x="0.5" y="0.5" rx="6" width="399" height="197"/>
+<text class="t" x="20" y="30">Languages in recently updated repos</text>
+<clipPath id="c"><rect x="20" y="44" width="360" height="8" rx="4"/></clipPath><g clip-path="url(#c)">
+<rect x="20.00" y="44" width="164.97" height="8" fill="#f34b7d"/>
+<rect x="184.47" y="44" width="86.88" height="8" fill="hsl(288,55%,55%)"/>
+<rect x="270.85" y="44" width="57.96" height="8" fill="#b07219"/>
+<rect x="328.31" y="44" width="30.80" height="8" fill="#555555"/>
+<rect x="358.61" y="44" width="7.19" height="8" fill="#178600"/>
+<rect x="365.31" y="44" width="5.89" height="8" fill="hsl(198,55%,55%)"/>
+<rect x="370.69" y="44" width="3.14" height="8" fill="#89e051"/>
+<rect x="373.34" y="44" width="2.39" height="8" fill="#701516"/>
+<rect x="375.22" y="44" width="5.28" height="8" fill="#8b949e"/>
+</g>
+<circle cx="25" cy="72" r="5" fill="#f34b7d"/><text class="l" x="36" y="76">C++ 45.7%</text>
+<circle cx="215" cy="72" r="5" fill="hsl(288,55%,55%)"/><text class="l" x="226" y="76">GDScript 24.0%</text>
+<circle cx="25" cy="96" r="5" fill="#b07219"/><text class="l" x="36" y="100">Java 16.0%</text>
+<circle cx="215" cy="96" r="5" fill="#555555"/><text class="l" x="226" y="100">C 8.4%</text>
+<circle cx="25" cy="120" r="5" fill="#178600"/><text class="l" x="36" y="124">C# 1.9%</text>
+<circle cx="215" cy="120" r="5" fill="hsl(198,55%,55%)"/><text class="l" x="226" y="124">GDShader 1.5%</text>
+<circle cx="25" cy="144" r="5" fill="#89e051"/><text class="l" x="36" y="148">Shell 0.7%</text>
+<circle cx="215" cy="144" r="5" fill="#701516"/><text class="l" x="226" y="148">Ruby 0.5%</text>
+<circle cx="25" cy="168" r="5" fill="#8b949e"/><text class="l" x="36" y="172">Other 1.3%</text>
+</svg>
