@@ -13,6 +13,6 @@
 <circle cx="25" cy="54" r="4" fill="#8957e5"/><text class="l" x="38" y="58">Repositories updated (last 180 days)</text><text class="v" x="380" y="58" text-anchor="end">4</text>
 <circle cx="25" cy="80" r="4" fill="#8957e5"/><text class="l" x="38" y="84">Public repositories</text><text class="v" x="380" y="84" text-anchor="end">6</text>
 <circle cx="25" cy="106" r="4" fill="#8957e5"/><text class="l" x="38" y="110">Stars earned</text><text class="v" x="380" y="110" text-anchor="end">22</text>
-<circle cx="25" cy="132" r="4" fill="#8957e5"/><text class="l" x="38" y="136">Commits (last year)</text><text class="v" x="380" y="136" text-anchor="end">171</text>
+<circle cx="25" cy="132" r="4" fill="#8957e5"/><text class="l" x="38" y="136">Commits (last year)</text><text class="v" x="380" y="136" text-anchor="end">172</text>
 <circle cx="25" cy="158" r="4" fill="#8957e5"/><text class="l" x="38" y="162">Pull requests (last year)</text><text class="v" x="380" y="162" text-anchor="end">0</text>
 </svg>
